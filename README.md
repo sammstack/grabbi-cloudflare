@@ -4,6 +4,9 @@ Finds the cheapest vegetables in Coimbatore and uses an LLM to suggest cheap Sou
 
 **Live demo:** https://grabbi.heyitssam-me.workers.dev
 
+<img width="1366" height="768" alt="Screenshot From 2026-12-19 19-52-58" src="https://github.com/user-attachments/assets/91f12c70-71f7-41b2-b603-5092df5e47ce" />
+
+
 ## How it works
 Browser -> Cloudflare Worker -> Workers AI
 
